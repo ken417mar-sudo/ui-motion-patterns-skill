@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Motion Patterns"
+  short_description: "Apply reusable CSS/JS UI motion patterns."
+  default_prompt: "Use UI Motion Patterns to add polished, lightweight interaction animations to this interface."
